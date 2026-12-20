@@ -1,0 +1,212 @@
+{
+  "twilight_sparkle_idle": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_idle"
+    ]
+  },
+  "twilight_sparkle_happy": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_happy"
+    ]
+  },
+  "twilight_sparkle_hurt": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_hurt"
+    ]
+  },
+  "twilight_sparkle_death": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_death"
+    ]
+  },
+  "twilight_sparkle_tame": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_tame"
+    ]
+  },
+  "twilight_sparkle_neigh": {
+    "sounds": [
+      "equestria:entity/twilight_sparkle_neigh"
+    ]
+  },
+  "rainbow_dash_idle": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_idle"
+    ]
+  },
+  "rainbow_dash_happy": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_happy"
+    ]
+  },
+  "rainbow_dash_hurt": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_hurt"
+    ]
+  },
+  "rainbow_dash_death": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_death"
+    ]
+  },
+  "rainbow_dash_tame": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_tame"
+    ]
+  },
+  "rainbow_dash_neigh": {
+    "sounds": [
+      "equestria:entity/rainbow_dash_neigh"
+    ]
+  },
+  "pinkie_pie_idle": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_idle"
+    ]
+  },
+  "pinkie_pie_happy": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_happy"
+    ]
+  },
+  "pinkie_pie_hurt": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_hurt"
+    ]
+  },
+  "pinkie_pie_death": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_death"
+    ]
+  },
+  "pinkie_pie_tame": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_tame"
+    ]
+  },
+  "pinkie_pie_neigh": {
+    "sounds": [
+      "equestria:entity/pinkie_pie_neigh"
+    ]
+  },
+  "rarity_idle": {
+    "sounds": [
+      "equestria:entity/rarity_idle"
+    ]
+  },
+  "rarity_happy": {
+    "sounds": [
+      "equestria:entity/rarity_happy"
+    ]
+  },
+  "rarity_hurt": {
+    "sounds": [
+      "equestria:entity/rarity_hurt"
+    ]
+  },
+  "rarity_death": {
+    "sounds": [
+      "equestria:entity/rarity_death"
+    ]
+  },
+  "rarity_tame": {
+    "sounds": [
+      "equestria:entity/rarity_tame"
+    ]
+  },
+  "rarity_neigh": {
+    "sounds": [
+      "equestria:entity/rarity_neigh"
+    ]
+  },
+  "applejack_idle": {
+    "sounds": [
+      "equestria:entity/applejack_idle"
+    ]
+  },
+  "applejack_happy": {
+    "sounds": [
+      "equestria:entity/applejack_happy"
+    ]
+  },
+  "applejack_hurt": {
+    "sounds": [
+      "equestria:entity/applejack_hurt"
+    ]
+  },
+  "applejack_death": {
+    "sounds": [
+      "equestria:entity/applejack_death"
+    ]
+  },
+  "applejack_tame": {
+    "sounds": [
+      "equestria:entity/applejack_tame"
+    ]
+  },
+  "applejack_neigh": {
+    "sounds": [
+      "equestria:entity/applejack_neigh"
+    ]
+  },
+  "fluttershy_idle": {
+    "sounds": [
+      "equestria:entity/fluttershy_idle"
+    ]
+  },
+  "fluttershy_happy": {
+    "sounds": [
+      "equestria:entity/fluttershy_happy"
+    ]
+  },
+  "fluttershy_hurt": {
+    "sounds": [
+      "equestria:entity/fluttershy_hurt"
+    ]
+  },
+  "fluttershy_death": {
+    "sounds": [
+      "equestria:entity/fluttershy_death"
+    ]
+  },
+  "fluttershy_tame": {
+    "sounds": [
+      "equestria:entity/fluttershy_tame"
+    ]
+  },
+  "fluttershy_neigh": {
+    "sounds": [
+      "equestria:entity/fluttershy_neigh"
+    ]
+  },
+  "pony_idle": {
+    "sounds": [
+      "equestria:entity/pony_idle"
+    ]
+  },
+  "pony_happy": {
+    "sounds": [
+      "equestria:entity/pony_happy"
+    ]
+  },
+  "pony_hurt": {
+    "sounds": [
+      "equestria:entity/pony_hurt"
+    ]
+  },
+  "pony_death": {
+    "sounds": [
+      "equestria:entity/pony_death"
+    ]
+  },
+  "pony_tame": {
+    "sounds": [
+      "equestria:entity/pony_tame"
+    ]
+  },
+  "pony_neigh": {
+    "sounds": [
+      "equestria:entity/pony_neigh"
+    ]
+  }
+}
